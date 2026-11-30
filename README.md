@@ -43,6 +43,8 @@ Special discounts and promotional pricing on AI tools.
 
 Verified promotional codes and special offers.
 
+- **HOL Guard** (AI Coding) — HOL Guard is a firewall for any AI agent. It checks agent tool calls before they run. 30% off with code PROTECT-YOUR-AGENT. Official website: https://hol.org/guard — Verified 2026-11-30. No expiration date is published for this code.
+
 ## 🔗 Official Links
 
 All offers should link to the **official website of the AI tool** whenever possible.
@@ -94,3 +96,4 @@ Offer information is verified using official websites and includes a verificatio
 - [Canva](https://www.canva.com/pricing/)
 - [ElevenLabs](https://elevenlabs.io/pricing)
 - [Perplexity](https://www.perplexity.ai/)
+- [HOL Guard](https://hol.org/guard)
